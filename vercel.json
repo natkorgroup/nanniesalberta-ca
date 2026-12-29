@@ -1,0 +1,36 @@
+{
+  "rewrites": [
+    {
+      "source": "/default.aspx",
+      "destination": "/default.aspx.html"
+    },
+    {
+      "source": "/aboutus.aspx",
+      "destination": "/aboutus.aspx.html"
+    },
+    {
+      "source": "/HiringaCaregiver.aspx",
+      "destination": "/HiringaCaregiver.aspx.html"
+    },
+    {
+      "source": "/HiringaNanny.aspx",
+      "destination": "/HiringaNanny.aspx.html"
+    },
+    {
+      "source": "/sitemap.aspx",
+      "destination": "/sitemap.aspx.html"
+    },
+    {
+      "source": "/contactus.aspx",
+      "destination": "/contactus.aspx.html"
+    },
+    {
+      "source": "/WhyNanniesAlberta.aspx",
+      "destination": "/WhyNanniesAlberta.aspx.html"
+    },
+    {
+      "source": "/HiringaForeignNannyorCaregiver.aspx",
+      "destination": "/HiringaForeignNannyorCaregiver.aspx.html"
+    }
+  ]
+}
